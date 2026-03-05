@@ -1,0 +1,524 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123",
+      "fullName": "Nguyen Tran Nhan Duc",
+      "email": "duc@example.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=nguyen"
+    },
+    {
+      "id": "5a7f",
+      "username": "ducnguyener",
+      "password": "1",
+      "fullName": "ducnguyener",
+      "email": "nhanduc291220008@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.5679711687491203"
+    },
+    {
+      "id": "53a7",
+      "username": "nhung",
+      "password": "123",
+      "fullName": "Nguyễn Khánh Nhung",
+      "email": "nhung07@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.9924391239506176"
+    },
+    {
+      "id": "4ac6",
+      "username": "mi",
+      "password": "d asd a",
+      "fullName": " đá asd asd ",
+      "email": "nhanduc291220008@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.8755230117539963"
+    },
+    {
+      "id": "1419",
+      "username": "nhi",
+      "password": "1234567",
+      "fullName": "nhi",
+      "email": "nhanduc291220028@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.9516351393613527"
+    },
+    {
+      "id": "5920",
+      "name": "Nguyễn Trần Nhân Đức",
+      "email": "duc@gmail.com",
+      "password": "1",
+      "avatar": "https://ui-avatars.com/api/?name=Nguyễn Trần Nhân Đức"
+    },
+    {
+      "id": "ac69",
+      "name": "nhanduc29122008@gmail.com",
+      "email": "1@gmail.com",
+      "password": "1",
+      "avatar": "https://ui-avatars.com/api/?name=nhanduc29122008@gmail.com"
+    },
+    {
+      "id": "2d64",
+      "name": "nhanduc29122008@gmail.com",
+      "email": "test@gmail.com",
+      "password": "test",
+      "avatar": "https://ui-avatars.com/api/?name=nhanduc29122008@gmail.com"
+    },
+    {
+      "id": "11c2",
+      "username": "duc",
+      "password": "nhanduc2008",
+      "fullName": "duc",
+      "email": "ducntntd01400@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.7861098172446007"
+    },
+    {
+      "id": "dab8",
+      "username": "nguyen",
+      "password": "123456",
+      "fullName": "nguyen",
+      "email": "nguyen@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.6648575429098387"
+    },
+    {
+      "id": "39cc",
+      "username": "kiet",
+      "password": "123456",
+      "fullName": "kiet",
+      "email": "kiet@gmail.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=0.9961875717670322"
+    },
+    {
+      "id": "99ca",
+      "fullName": "My",
+      "email": "seri001s2008@gmail.com",
+      "username": "Kiet",
+      "password": "123",
+      "gender": "Nam",
+      "dob": "2026-03-27",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kiet"
+    },
+    {
+      "id": "ed26",
+      "fullName": "Pham Dang Duong",
+      "email": "phamdangduongp@gmail.com",
+      "username": "duongpham",
+      "password": "123456",
+      "gender": "Khác",
+      "dob": "2008-03-23",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CC"
+    },
+    {
+      "id": "cf1f",
+      "fullName": "Nguyễn Trần Nhân Đức",
+      "email": "nhanduc29122008@gmail.com",
+      "username": "ducnguyen",
+      "password": "123456",
+      "gender": "Nam",
+      "dob": "2008-12-29",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ducnguyen"
+    }
+  ],
+  "posts": [
+    {
+      "id": "bb5a",
+      "userId": "5a7f",
+      "title": "đay là bài viết demo",
+      "image": "https://placehold.co/1600x3400/1a1a1a/FFF?text=RTX+4090+",
+      "content": "ld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadmld maslmd lks;amd lsamdklsamkldmsakldmaskldmaksmdksadm",
+      "createdAt": "2026-02-24T19:28:06.288Z"
+    },
+    {
+      "id": "6e6f",
+      "userId": "1",
+      "title": "http://localhost:5173/home",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "content": "**HẾt**\n##1",
+      "createdAt": "2026-02-24T19:31:59.875Z"
+    },
+    {
+      "id": "66f6",
+      "userId": "39cc",
+      "title": "Bai viet hehe",
+      "image": "https://www.google.com/imgres?q=anh&imgurl=https%3A%2F%2Fdeviet.vn%2Fwp-content%2Fuploads%2F2019%2F04%2Fvuong-quoc-anh.jpg&imgrefurl=https%3A%2F%2Fdeviet.vn%2Fvuong-quoc-anh%2F&docid=mhxAwdaoMb48yM&tbnid=emK0-mwonAw_vM&vet=12ahUKEwiAraHA2_SSAxWOS2wGHZoIIYEQnPAOegQIHxAB..i&w=650&h=400&hcb=2&ved=2ahUKEwiAraHA2_SSAxWOS2wGHZoIIYEQnPAOegQIHxAB",
+      "content": "**Nuoc Anh**",
+      "createdAt": "2026-02-25T13:10:14.803Z"
+    },
+    {
+      "id": "0de7",
+      "userId": "5a7f",
+      "title": "d ád",
+      "image": "",
+      "content": "d ád",
+      "createdAt": "2026-02-25T18:48:07.238Z"
+    },
+    {
+      "id": "fe9f",
+      "userId": "5a7f",
+      "title": "hay",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyb6Maaw65vOepudlHOo_HW5UJV19yM6fdfg&s",
+      "content": "hehe",
+      "createdAt": "2026-02-26T04:00:22.364Z"
+    },
+    {
+      "id": "a636",
+      "userId": "cf1f",
+      "title": "bai viet demo",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe0x6PQzHK5ir1onbkQj9nkf1h6Eb5CbP0Ag&s",
+      "content": "**Bai viet**\n\n- co lua",
+      "createdAt": "2026-02-26T04:11:52.990Z"
+    },
+    {
+      "id": "2a2b",
+      "userId": "39cc",
+      "title": "demo",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe0x6PQzHK5ir1onbkQj9nkf1h6Eb5CbP0Ag&s",
+      "content": "**day**\n## jffasd\n\n",
+      "createdAt": "2026-02-26T04:17:49.778Z"
+    },
+    {
+      "id": "3389",
+      "userId": "39cc",
+      "title": "dsfsf",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe0x6PQzHK5ir1onbkQj9nkf1h6Eb5CbP0Ag&s",
+      "content": "![Tên Ảnh](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe0x6PQzHK5ir1onbkQj9nkf1h6Eb5CbP0Ag&s)",
+      "createdAt": "2026-02-26T04:18:53.336Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1001",
+      "postId": null,
+      "userId": "1",
+      "content": "Tuyệt vời! Chúc dự án ASM đạt điểm tối đa!",
+      "createdAt": "2026-02-25T10:05:00.000Z"
+    },
+    {
+      "id": "4264",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "hayy thi",
+      "createdAt": "2026-02-24T19:26:30.365Z"
+    },
+    {
+      "id": "9072",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "hay thi",
+      "createdAt": "2026-02-24T19:26:33.644Z"
+    },
+    {
+      "id": "4cfc",
+      "postId": "bb5a",
+      "userId": "5a7f",
+      "content": "vcvv",
+      "createdAt": "2026-02-24T19:28:25.267Z"
+    },
+    {
+      "id": "8574",
+      "postId": "bb5a",
+      "userId": "5a7f",
+      "content": "fff",
+      "createdAt": "2026-02-24T19:28:31.833Z"
+    },
+    {
+      "id": "d6f2",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "dáda",
+      "createdAt": "2026-02-24T19:28:41.984Z"
+    },
+    {
+      "id": "5b7f",
+      "postId": "bb5a",
+      "userId": "1",
+      "content": "hay thi",
+      "createdAt": "2026-02-24T19:30:12.352Z"
+    },
+    {
+      "id": "e0b9",
+      "postId": null,
+      "userId": "1",
+      "content": "hay thi",
+      "createdAt": "2026-02-24T19:30:24.670Z"
+    },
+    {
+      "id": "8930",
+      "postId": "6e6f",
+      "userId": "1",
+      "content": "hay thi",
+      "createdAt": "2026-02-24T19:32:23.560Z"
+    },
+    {
+      "id": "6de3",
+      "postId": "6e6f",
+      "userId": "5a7f",
+      "content": "hay",
+      "createdAt": "2026-02-24T19:32:41.420Z"
+    },
+    {
+      "id": "5e03",
+      "postId": "6e6f",
+      "userId": "5a7f",
+      "content": "????",
+      "createdAt": "2026-02-25T00:43:03.159Z"
+    },
+    {
+      "id": "26ee",
+      "postId": null,
+      "userId": "1",
+      "content": "ccc",
+      "createdAt": "2026-02-25T02:50:30.345Z"
+    },
+    {
+      "id": "ff00",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "cc",
+      "createdAt": "2026-02-25T03:53:54.274Z"
+    },
+    {
+      "id": "4b64",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "dđ",
+      "createdAt": "2026-02-25T03:55:54.492Z"
+    },
+    {
+      "id": "0952",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "cc",
+      "createdAt": "2026-02-25T03:56:38.450Z"
+    },
+    {
+      "id": "1b6a",
+      "postId": null,
+      "userId": "5a7f",
+      "content": "cccc",
+      "createdAt": "2026-02-25T03:56:40.590Z"
+    },
+    {
+      "id": "4cd4",
+      "postId": "6e6f",
+      "userId": "1",
+      "content": "d",
+      "createdAt": "2026-02-25T04:15:06.475Z"
+    },
+    {
+      "id": "df10",
+      "postId": "6e6f",
+      "userId": "1",
+      "content": "dad",
+      "createdAt": "2026-02-25T04:15:19.094Z"
+    },
+    {
+      "id": "bb00",
+      "postId": "bb5a",
+      "userId": "1",
+      "content": "hay",
+      "createdAt": "2026-02-25T13:07:32.320Z"
+    },
+    {
+      "id": "8b57",
+      "postId": "66f6",
+      "userId": "dab8",
+      "content": "bai viet hay qua",
+      "createdAt": "2026-02-25T13:11:04.408Z"
+    },
+    {
+      "id": "9c45",
+      "postId": "66f6",
+      "userId": "dab8",
+      "content": "eee",
+      "createdAt": "2026-02-25T14:33:44.989Z"
+    },
+    {
+      "id": "b6a3",
+      "postId": "66f6",
+      "userId": "5a7f",
+      "content": "hay that",
+      "createdAt": "2026-02-26T02:57:13.869Z"
+    }
+  ],
+  "likes": [
+    {
+      "id": "e144",
+      "postId": null,
+      "userId": "5a7f"
+    },
+    {
+      "id": "5968",
+      "postId": "6e6f",
+      "userId": "1"
+    },
+    {
+      "id": "9a9a",
+      "postId": null,
+      "userId": "1"
+    },
+    {
+      "id": "b02b",
+      "postId": null,
+      "userId": "5a7f"
+    },
+    {
+      "id": "82ff",
+      "postId": "bb5a",
+      "userId": "5a7f"
+    },
+    {
+      "id": "5cd6",
+      "postId": "bb5a",
+      "userId": "1"
+    },
+    {
+      "id": "846f",
+      "postId": "66f6",
+      "userId": "dab8"
+    },
+    {
+      "id": "a208",
+      "postId": "66f6",
+      "userId": "99ca"
+    },
+    {
+      "id": "36d8",
+      "postId": "0de7",
+      "userId": "5a7f"
+    },
+    {
+      "id": "c724",
+      "postId": "66f6",
+      "userId": "5a7f"
+    },
+    {
+      "id": "43b7",
+      "postId": "a636",
+      "userId": "cf1f"
+    },
+    {
+      "id": "4677",
+      "postId": "66f6",
+      "userId": "39cc"
+    },
+    {
+      "id": "223c",
+      "postId": "3389",
+      "userId": "cf1f"
+    },
+    {
+      "id": "053b",
+      "postId": "2a2b",
+      "userId": "cf1f"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "89c9",
+      "targetUserId": "5a7f",
+      "actorId": "1",
+      "postId": "bb5a",
+      "type": "like",
+      "isRead": true,
+      "createdAt": "2026-02-25T13:07:13.516Z"
+    },
+    {
+      "id": "4e8a",
+      "targetUserId": "39cc",
+      "actorId": "dab8",
+      "postId": "66f6",
+      "type": "like",
+      "isRead": true,
+      "createdAt": "2026-02-25T13:10:52.753Z"
+    },
+    {
+      "id": "1ab4",
+      "targetUserId": "39cc",
+      "actorId": "dab8",
+      "postId": "66f6",
+      "type": "comment",
+      "isRead": true,
+      "createdAt": "2026-02-25T13:11:04.424Z"
+    },
+    {
+      "id": "9275",
+      "targetUserId": "39cc",
+      "actorId": "dab8",
+      "postId": "66f6",
+      "type": "comment",
+      "isRead": true,
+      "createdAt": "2026-02-25T14:33:45.005Z"
+    },
+    {
+      "id": "f36c",
+      "targetUserId": "39cc",
+      "actorId": "99ca",
+      "postId": "66f6",
+      "type": "like",
+      "isRead": true,
+      "createdAt": "2026-02-25T18:02:52.339Z"
+    },
+    {
+      "id": "da0d",
+      "targetUserId": "39cc",
+      "actorId": "5a7f",
+      "postId": "66f6",
+      "type": "comment",
+      "isRead": true,
+      "createdAt": "2026-02-26T02:57:13.883Z"
+    },
+    {
+      "id": "48bc",
+      "targetUserId": "39cc",
+      "actorId": "cf1f",
+      "postId": "3389",
+      "type": "like",
+      "isRead": false,
+      "createdAt": "2026-02-26T10:40:54.788Z"
+    },
+    {
+      "id": "dcd0",
+      "targetUserId": "39cc",
+      "actorId": "cf1f",
+      "postId": "2a2b",
+      "type": "like",
+      "isRead": false,
+      "createdAt": "2026-02-26T10:40:57.648Z"
+    }
+  ],
+  "friendships": [
+    {
+      "id": "388f",
+      "senderId": "99ca",
+      "receiverId": "1",
+      "status": "pending",
+      "createdAt": "2026-02-25T17:38:33.271Z"
+    },
+    {
+      "id": "207c",
+      "senderId": "99ca",
+      "receiverId": "39cc",
+      "status": "accepted",
+      "createdAt": "2026-02-25T18:00:41.008Z"
+    },
+    {
+      "id": "5653",
+      "senderId": "39cc",
+      "receiverId": "1",
+      "status": "pending",
+      "createdAt": "2026-02-25T18:16:44.334Z"
+    },
+    {
+      "id": "e84e",
+      "senderId": "39cc",
+      "receiverId": "5a7f",
+      "status": "accepted",
+      "createdAt": "2026-02-25T18:17:50.429Z"
+    },
+    {
+      "id": "1694",
+      "senderId": "39cc",
+      "receiverId": "1419",
+      "status": "pending",
+      "createdAt": "2026-02-26T04:16:40.914Z"
+    }
+  ]
+}
